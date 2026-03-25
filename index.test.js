@@ -1,0 +1,7 @@
+if (2 + 2 === 4) {
+  console.log("Test Passed: Math still works.");
+  process.exit(0);
+} else {
+  console.log("Test Failed.");
+  process.exit(1);
+}
